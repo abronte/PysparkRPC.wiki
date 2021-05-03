@@ -1,4 +1,4 @@
-# Welcome to the PysparkRPC wiki!
+# PysparkRPC
 
 ## Currently supported
 * Most dataframe functions
